@@ -1,11 +1,4 @@
-'use client';
-
-import { useMiniKit } from '@coinbase/minikit';
-
 export function Header() {
-  const { context } = useMiniKit();
-  const displayName = context?.user?.displayName || 'Developer';
-
   return (
     <header className="bg-surface shadow-card">
       <div className="max-w-lg mx-auto px-4 py-6">
@@ -21,11 +14,6 @@ export function Header() {
           <p className="text-body text-gray-600">
             Navigate and build on Base – instantly
           </p>
-          {displayName !== 'Developer' && (
-            <p className="text-sm text-golden-600 mt-2">
-              Welcome, {displayName}!
-            </p>
-          )}
         </div>
       </div>
     </header>
