@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "BaseFlow Assistant",
+    "subtitle": "Built with Zara",
+    "description": "BaseFlow Assistant is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://1564e82ef4c6442e8964eeab198d65db-7dzo.vercel.app",
+    "splashImageUrl": "https://1564e82ef4c6442e8964eeab198d65db-7dzo.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://1564e82ef4c6442e8964eeab198d65db-7dzo.vercel.app/image.png",
+    "tagline": "BaseFlow Assistant",
+    "screenshotUrls": [
+      "https://1564e82ef4c6442e8964eeab198d65db-7dzo.vercel.app/screenshot.png",
+      "https://1564e82ef4c6442e8964eeab198d65db-7dzo.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://1564e82ef4c6442e8964eeab198d65db-7dzo.vercel.app/api/webhook"
+  }
+}
